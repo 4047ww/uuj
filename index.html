@@ -201,10 +201,10 @@
     <link href="https://fontsapi.zeoseven.com/507/main/result.css" onload="this.rel='stylesheet'" rel="preload" as="style" crossorigin />
     <noscript><link rel="stylesheet" href="https://fontsapi.zeoseven.com/507/main/result.css" /></noscript>
     <title>幽幽机</title>
-    <script type="module" crossorigin src="./assets/index-BJe0BncK.js"></script>
+    <script type="module" crossorigin src="./assets/index-BJKfqViB.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/dataResetGuard-B3LN8o7D.js">
     <link rel="modulepreload" crossorigin href="./assets/react-runtime-CsPkwV9P.js">
-    <link rel="modulepreload" crossorigin href="./assets/memory-engine-BFAhudWY.js">
+    <link rel="modulepreload" crossorigin href="./assets/memory-engine-D-1wzHrC.js">
     <link rel="stylesheet" crossorigin href="./assets/index-QKsnym86.css">
   </head>
   <body>
@@ -248,5 +248,31 @@
     </aside>
     <div id="root"></div>
     <script>window.dispatchEvent(new CustomEvent('xsj-startup-phase', { detail: 'resources' }));</script>
-  </body>
+  <dialog id="xsj-pages-source" aria-labelledby="xsj-pages-source-title" aria-describedby="xsj-pages-source-info">
+  <h2 id="xsj-pages-source-title">幽幽机是免费公开的</h2>
+  <p id="xsj-pages-source-info">你打开的是本地文件或其他网站上的副本。如果你为下载或激活付过费，可能遇到了倒卖。作者在 GitHub Pages 免费提供这个版本。</p>
+  <p>已有存档保存在当前浏览器。换网址前，可以先在「备份与恢复」导出备份。</p>
+  <a href="https://anxiaoyou8-lang.github.io/uuj/" target="_blank" rel="noopener noreferrer">打开官方免费版 ↗</a>
+  <form method="dialog"><button type="submit">继续使用当前版本</button></form>
+</dialog>
+<style>
+  #xsj-pages-source { box-sizing:border-box; width:min(26rem,calc(100% - 2rem)); max-height:85vh; overflow:auto; margin:auto; padding:24px;
+    color:#39343b; background:#fff; border:1px solid #e9e3e8; border-radius:18px; font:15px/1.65 system-ui,sans-serif; text-align:left; }
+  #xsj-pages-source:not([open]) { display:none; }
+  #xsj-pages-source::backdrop { background:rgb(35 28 33 / 48%); }
+  #xsj-pages-source h2 { margin:0; font-size:21px; }
+  #xsj-pages-source p { margin:12px 0; }
+  #xsj-pages-source a { color:#75465f; }
+  #xsj-pages-source button { width:100%; min-height:44px; margin-top:16px; border:0; border-radius:10px; background:#87566f; color:white; font:inherit; cursor:pointer; }
+</style>
+<script>
+  (() => {
+    const official = new URL('https://anxiaoyou8-lang.github.io/uuj/');
+    if (location.origin === official.origin &&
+        (location.pathname === '/uuj' || location.pathname.startsWith(official.pathname))) return;
+    document.getElementById('xsj-pages-source').showModal();
+  })();
+</script>
+
+</body>
 </html>
